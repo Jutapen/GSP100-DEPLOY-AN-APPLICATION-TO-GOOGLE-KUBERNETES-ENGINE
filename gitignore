@@ -1,0 +1,23 @@
+# Penjaga kredensial
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+.env
+.env.*
+*.secret
+*.secrets
+id_rsa*
+id_ed25519*
+credentials*
+kubeconfig*
+.kube/
+.config/
+.ssh/
+.gcloud/
+# Sampah umum
+*.log
+*.swp
+.DS_Store
